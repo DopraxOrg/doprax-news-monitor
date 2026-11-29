@@ -2,11 +2,12 @@
 
 Automated ecosystem news relevant to Doprax users.
 
-Last update: 2026-11-28 16:26 UTC
+Last update: 2026-11-29 16:33 UTC
 
 ## Latest Signals
 
 <!-- NEWS START -->
+- Sun, 29 Nov 2026 16:30:02 +0000 — [How to Run Tencent OmniEVIE-4B Locally (It Outputs a 2048-Dim Vector per Token)](https://dev.to/alanwest/how-to-run-tencent-omnievie-4b-locally-it-outputs-a-2048-dim-vector-per-token-13df)
 - Fri, 27 Nov 2026 23:00:30 +0000 — [Tabernetes: A Kubernetes cluster whose nodes are browser tabs](https://tabernet.es/)
 - Sat, 28 Nov 2026 16:24:27 +0000 — [I built a full-stack portfolio site in a 1GB sandbox — and it's live on GitHub Pages](https://dev.to/bi_quang_f7db903e86c1505/i-built-a-full-stack-portfolio-site-in-a-1gb-sandbox-and-its-live-on-github-pages-245a)
 - Fri, 27 Nov 2026 17:31:47 +0000 — [A sandbox for Claude Code: running it headless in a cloud workspace](https://dev.to/sandscale/a-sandbox-for-claude-code-running-it-headless-in-a-cloud-workspace-fm8)
@@ -106,5 +107,4 @@ Last update: 2026-11-28 16:26 UTC
 - 2026-11-06T22:35:42+00:00 — [Server setup help/advice](https://www.reddit.com/r/selfhosted/comments/1xpqatz/server_setup_helpadvice/)
 - 2026-11-05T14:12:59+00:00 — [openssh on musl (eg. alpine) accepts any password > 256 characters for accounts with login disabled](https://www.reddit.com/r/selfhosted/comments/1xojnsm/openssh_on_musl_eg_alpine_accepts_any_password/)
 - 2026-11-06T20:39:08+00:00 — [Docker network configuration](https://www.reddit.com/r/selfhosted/comments/1xpnina/docker_network_configuration/)
-- Fri, 06 Nov 2026 03:16:26 +0000 — [Nvidia Kubernetes Engine (NVKE)](https://github.com/dsx-ai-factory/nvke)
 <!-- NEWS END -->
