@@ -2,11 +2,13 @@
 
 Automated ecosystem news relevant to Doprax users.
 
-Last update: 2026-12-02 05:04 UTC
+Last update: 2026-12-03 09:30 UTC
 
 ## Latest Signals
 
 <!-- NEWS START -->
+- Wed, 02 Dec 2026 21:26:00 +0000 — [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
+- Thu, 03 Dec 2026 04:53:34 +0000 — [Show HN: Self-hosted Docker image registry. One container, two simple accounts](https://github.com/dellarb/registreasy)
 - Wed, 02 Dec 2026 04:59:58 +0000 — [NAT Gateway vs VPC Endpoints: The Hidden AWS Networking Cost](https://dev.to/omayrashraf/nat-gateway-vs-vpc-endpoints-the-hidden-aws-networking-cost-22f8)
 - Sun, 29 Nov 2026 16:30:02 +0000 — [How to Run Tencent OmniEVIE-4B Locally (It Outputs a 2048-Dim Vector per Token)](https://dev.to/alanwest/how-to-run-tencent-omnievie-4b-locally-it-outputs-a-2048-dim-vector-per-token-13df)
 - Fri, 27 Nov 2026 23:00:30 +0000 — [Tabernetes: A Kubernetes cluster whose nodes are browser tabs](https://tabernet.es/)
@@ -105,6 +107,4 @@ Last update: 2026-12-02 05:04 UTC
 - Sat, 07 Nov 2026 14:23:32 +0000 — [FastAPI: eventos de email sin polling ciego](https://dev.to/oliviachen7/fastapi-eventos-de-email-sin-polling-ciego-3kmc)
 - 2026-11-06T21:43:03+00:00 — [M1 Pro, 16GB as a homelab or shall I sell it for a mini pc?](https://www.reddit.com/r/selfhosted/comments/1xpp27c/m1_pro_16gb_as_a_homelab_or_shall_i_sell_it_for_a/)
 - 2026-11-07T12:06:52+00:00 — [Replycant - self-hosted image storage](https://www.reddit.com/r/selfhosted/comments/1xq4uhp/replycant_selfhosted_image_storage/)
-- 2026-11-06T22:35:42+00:00 — [Server setup help/advice](https://www.reddit.com/r/selfhosted/comments/1xpqatz/server_setup_helpadvice/)
-- 2026-11-05T14:12:59+00:00 — [openssh on musl (eg. alpine) accepts any password > 256 characters for accounts with login disabled](https://www.reddit.com/r/selfhosted/comments/1xojnsm/openssh_on_musl_eg_alpine_accepts_any_password/)
 <!-- NEWS END -->
