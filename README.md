@@ -2,11 +2,13 @@
 
 Automated ecosystem news relevant to Doprax users.
 
-Last update: 2026-12-05 16:38 UTC
+Last update: 2026-12-06 16:38 UTC
 
 ## Latest Signals
 
 <!-- NEWS START -->
+- Sun, 06 Dec 2026 16:31:38 +0000 — [Best Burp Suite Alternative Mobile APKs for Android in 2026 (No Root & On-Device Pentesting)](https://dev.to/rootshell76/best-burp-suite-alternative-mobile-apks-for-android-in-2026-no-root-on-device-pentesting-4ojl)
+- Sun, 06 Dec 2026 16:31:03 +0000 — [Wrapping 22 ESG certification registries into one MCP server](https://dev.to/clestigon/wrapping-22-esg-certification-registries-into-one-mcp-server-11bf)
 - Sat, 05 Dec 2026 16:25:42 +0000 — [MCP Server Security: A Developer's Checklist](https://dev.to/samiullahchanna/mcp-server-security-a-developers-checklist-1157)
 - Fri, 04 Dec 2026 16:20:06 +0000 — [Cron vs systemd timers on a Linux server: when to use which, with working examples](https://dev.to/phantomvps/cron-vs-systemd-timers-on-a-linux-server-when-to-use-which-with-working-examples-d4l)
 - Fri, 04 Dec 2026 16:18:58 +0000 — [Why I built a 100% offline, subscription-free Apple Watch voice diary instead of a cloud AI app](https://dev.to/shaojun_r_56008ecb70aa407/i-went-against-the-saas-playbook-999-one-time-100-offline-apple-watch-voice-diary-instead-of-46d8)
@@ -105,6 +107,4 @@ Last update: 2026-12-05 16:38 UTC
 - 2026-11-08T14:19:58+00:00 — [AbuseBox: know you're blacklisted before your users do](https://www.reddit.com/r/selfhosted/comments/1xqzhp8/abusebox_know_youre_blacklisted_before_your_users/)
 - 2026-11-08T12:39:34+00:00 — [I built a self-hosted FastAPI gateway to control LLM API spending](https://www.reddit.com/r/selfhosted/comments/1xqxi7w/i_built_a_selfhosted_fastapi_gateway_to_control/)
 - 2026-11-08T04:05:28+00:00 — [Questions About Connecting Two Homelabs](https://www.reddit.com/r/selfhosted/comments/1xqpcix/questions_about_connecting_two_homelabs/)
-- 2026-11-07T02:59:18+00:00 — [VaultWarden or KeePassXC](https://www.reddit.com/r/selfhosted/comments/1xpvrr1/vaultwarden_or_keepassxc/)
-- Sat, 07 Nov 2026 14:24:06 +0000 — [Your AI agent isn’t stuck because it’s dumb. It’s stuck because it has amnesia.](https://dev.to/codebyaks/your-ai-agent-isnt-stuck-because-its-dumb-its-stuck-because-it-has-amnesia-pk5)
 <!-- NEWS END -->
