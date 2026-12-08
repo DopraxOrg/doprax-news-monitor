@@ -2,11 +2,12 @@
 
 Automated ecosystem news relevant to Doprax users.
 
-Last update: 2026-12-07 21:04 UTC
+Last update: 2026-12-08 19:50 UTC
 
 ## Latest Signals
 
 <!-- NEWS START -->
+- Tue, 08 Dec 2026 19:44:17 +0000 — [Most risky agent actions need no attacker. Permissions, MCP and containers.](https://dev.to/humanbound_ai/most-risky-agent-actions-need-no-attacker-permissions-mcp-and-containers-3ii0)
 - Mon, 07 Dec 2026 21:01:10 +0000 — [Pydantic Lets order.total = -5 Through by Default. Keep It at the Edge, Not the Domain](https://dev.to/gabrielanhaia/pydantic-lets-ordertotal-5-through-by-default-keep-it-at-the-edge-not-the-domain-50me)
 - Sun, 06 Dec 2026 16:31:38 +0000 — [Best Burp Suite Alternative Mobile APKs for Android in 2026 (No Root & On-Device Pentesting)](https://dev.to/rootshell76/best-burp-suite-alternative-mobile-apks-for-android-in-2026-no-root-on-device-pentesting-4ojl)
 - Sun, 06 Dec 2026 16:31:03 +0000 — [Wrapping 22 ESG certification registries into one MCP server](https://dev.to/clestigon/wrapping-22-esg-certification-registries-into-one-mcp-server-11bf)
@@ -106,5 +107,4 @@ Last update: 2026-12-07 21:04 UTC
 - Sun, 08 Nov 2026 14:23:55 +0000 — [React: formularios ágiles sin perder el foco](https://dev.to/silviutech/react-formularios-agiles-sin-perder-el-foco-b75)
 - 2026-11-08T11:08:38+00:00 — [IaC for selfhosted server?](https://www.reddit.com/r/selfhosted/comments/1xqw0r1/iac_for_selfhosted_server/)
 - 2026-11-08T14:19:58+00:00 — [AbuseBox: know you're blacklisted before your users do](https://www.reddit.com/r/selfhosted/comments/1xqzhp8/abusebox_know_youre_blacklisted_before_your_users/)
-- 2026-11-08T12:39:34+00:00 — [I built a self-hosted FastAPI gateway to control LLM API spending](https://www.reddit.com/r/selfhosted/comments/1xqxi7w/i_built_a_selfhosted_fastapi_gateway_to_control/)
 <!-- NEWS END -->
