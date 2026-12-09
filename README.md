@@ -2,11 +2,15 @@
 
 Automated ecosystem news relevant to Doprax users.
 
-Last update: 2026-12-08 19:50 UTC
+Last update: 2026-12-09 22:50 UTC
 
 ## Latest Signals
 
 <!-- NEWS START -->
+- Wed, 09 Dec 2026 22:46:48 +0000 — [Why EXPLAIN (ANALYZE) DELETE Breaks Read-Only AI Database Agents — And How I Formally Verified a Fix in Pure Lean 4](https://dev.to/goutham_reddyaenugu_b0e3/why-explain-analyze-delete-breaks-read-only-ai-database-agents-and-how-i-formally-verified-a-30oi)
+- Wed, 09 Dec 2026 22:46:13 +0000 — [A guide to reality | How the internet remembers you without your permission](https://dev.to/nexquon1/a-guide-to-reality-how-the-internet-remembers-you-without-your-permission-36f4)
+- Wed, 09 Dec 2026 22:45:04 +0000 — [Your Own VPN: Rent a Server, Fire Your VPN Provider, and Hire Yourself](https://dev.to/nexquon1/your-own-vpn-rent-a-server-fire-your-vpn-provider-and-hire-yourself-34f2)
+- Wed, 09 Dec 2026 22:43:34 +0000 — [I Built a SaaS in Two Months With AI. Writing Code Was the Easy Part](https://dev.to/altairdev/i-built-a-saas-in-two-months-with-ai-writing-code-was-the-easy-part-1ii2)
 - Tue, 08 Dec 2026 19:44:17 +0000 — [Most risky agent actions need no attacker. Permissions, MCP and containers.](https://dev.to/humanbound_ai/most-risky-agent-actions-need-no-attacker-permissions-mcp-and-containers-3ii0)
 - Mon, 07 Dec 2026 21:01:10 +0000 — [Pydantic Lets order.total = -5 Through by Default. Keep It at the Edge, Not the Domain](https://dev.to/gabrielanhaia/pydantic-lets-ordertotal-5-through-by-default-keep-it-at-the-edge-not-the-domain-50me)
 - Sun, 06 Dec 2026 16:31:38 +0000 — [Best Burp Suite Alternative Mobile APKs for Android in 2026 (No Root & On-Device Pentesting)](https://dev.to/rootshell76/best-burp-suite-alternative-mobile-apks-for-android-in-2026-no-root-on-device-pentesting-4ojl)
@@ -103,8 +107,4 @@ Last update: 2026-12-08 19:50 UTC
 - 2026-11-08T13:36:49+00:00 — [Domain structure, *.home.example.com or *.example.com](https://www.reddit.com/r/selfhosted/comments/1xqylfx/domain_structure_homeexamplecom_or_examplecom/)
 - 2026-11-08T22:14:31+00:00 — [Self Hosting Dashcams?](https://www.reddit.com/r/selfhosted/comments/1xrapn3/self_hosting_dashcams/)
 - 2026-11-09T15:33:08+00:00 — [How to handle .iso/disk images](https://www.reddit.com/r/selfhosted/comments/1xrupy9/how_to_handle_isodisk_images/)
-- 2026-11-09T11:16:04+00:00 — [Home Lab private setup: combine frontier model for reasoing with local model for execution. Does this exist?](https://www.reddit.com/r/selfhosted/comments/1xrp2t9/home_lab_private_setup_combine_frontier_model_for/)
-- Sun, 08 Nov 2026 14:23:55 +0000 — [React: formularios ágiles sin perder el foco](https://dev.to/silviutech/react-formularios-agiles-sin-perder-el-foco-b75)
-- 2026-11-08T11:08:38+00:00 — [IaC for selfhosted server?](https://www.reddit.com/r/selfhosted/comments/1xqw0r1/iac_for_selfhosted_server/)
-- 2026-11-08T14:19:58+00:00 — [AbuseBox: know you're blacklisted before your users do](https://www.reddit.com/r/selfhosted/comments/1xqzhp8/abusebox_know_youre_blacklisted_before_your_users/)
 <!-- NEWS END -->
