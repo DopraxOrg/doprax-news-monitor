@@ -2,11 +2,16 @@
 
 Automated ecosystem news relevant to Doprax users.
 
-Last update: 2026-12-09 22:50 UTC
+Last update: 2026-12-11 00:46 UTC
 
 ## Latest Signals
 
 <!-- NEWS START -->
+- Fri, 11 Dec 2026 00:45:08 +0000 — [ERPNext v16 Stock Optimization Advisor](https://dev.to/bijaktechnology/erpnext-v16-stock-optimization-advisor-2l5a)
+- Fri, 11 Dec 2026 00:44:52 +0000 — [Two Bases, One `settings` ConfigMap: A Render-First Check](https://dev.to/codepy_1473/two-bases-one-settings-configmap-a-render-first-check-42gc)
+- Fri, 11 Dec 2026 00:43:34 +0000 — [How Sentry Agent Tracing Caught Two Bugs My MCP Agent Was Hiding](https://dev.to/commodus67/how-sentry-agent-tracing-caught-two-bugs-my-mcp-agent-was-hiding-5144)
+- Fri, 11 Dec 2026 00:43:13 +0000 — [From MCP tool call to RAG-ready JSONL: a zero-dependency Node.js quickstart](https://dev.to/adagasolutions/from-mcp-tool-call-to-rag-ready-jsonl-a-zero-dependency-nodejs-quickstart-3gha)
+- Fri, 11 Dec 2026 00:41:55 +0000 — [When a pgvector search test returns 1 of 3 rows, split it into results, index use and recall tests](https://dev.to/uehara/when-a-pgvector-search-test-returns-1-of-3-rows-split-it-into-results-index-use-and-recall-tests-15l4)
 - Wed, 09 Dec 2026 22:46:48 +0000 — [Why EXPLAIN (ANALYZE) DELETE Breaks Read-Only AI Database Agents — And How I Formally Verified a Fix in Pure Lean 4](https://dev.to/goutham_reddyaenugu_b0e3/why-explain-analyze-delete-breaks-read-only-ai-database-agents-and-how-i-formally-verified-a-30oi)
 - Wed, 09 Dec 2026 22:46:13 +0000 — [A guide to reality | How the internet remembers you without your permission](https://dev.to/nexquon1/a-guide-to-reality-how-the-internet-remembers-you-without-your-permission-36f4)
 - Wed, 09 Dec 2026 22:45:04 +0000 — [Your Own VPN: Rent a Server, Fire Your VPN Provider, and Hire Yourself](https://dev.to/nexquon1/your-own-vpn-rent-a-server-fire-your-vpn-provider-and-hire-yourself-34f2)
@@ -102,9 +107,4 @@ Last update: 2026-12-09 22:50 UTC
 - Mon, 09 Nov 2026 17:47:32 +0000 — [Breaking the Cold Chain: Technical Breakdown of CVE-2025-41450 and Cyber-Physical OT Sabotage](https://dev.to/gabrieledattile/breaking-the-cold-chain-technical-breakdown-of-cve-2025-41450-and-cyber-physical-ot-sabotage-74h)
 - Mon, 09 Nov 2026 17:46:20 +0000 — [dature: type-safe configuration through plain dataclasses](https://dev.to/niccolum/dature-type-safe-configuration-through-plain-dataclasses-24bi)
 - 2026-11-08T20:36:44+00:00 — [AudioSilo - Self hosted audiobooks](https://www.reddit.com/r/selfhosted/comments/1xr8g7s/audiosilo_self_hosted_audiobooks/)
-- 2026-11-08T11:19:01+00:00 — [GitHub as VPN auth-provider](https://www.reddit.com/r/selfhosted/comments/1xqw6jq/github_as_vpn_authprovider/)
-- 2026-11-09T11:18:06+00:00 — [Looking for a google keep alternative(mostly todo list)](https://www.reddit.com/r/selfhosted/comments/1xrp42g/looking_for_a_google_keep_alternativemostly_todo/)
-- 2026-11-08T13:36:49+00:00 — [Domain structure, *.home.example.com or *.example.com](https://www.reddit.com/r/selfhosted/comments/1xqylfx/domain_structure_homeexamplecom_or_examplecom/)
-- 2026-11-08T22:14:31+00:00 — [Self Hosting Dashcams?](https://www.reddit.com/r/selfhosted/comments/1xrapn3/self_hosting_dashcams/)
-- 2026-11-09T15:33:08+00:00 — [How to handle .iso/disk images](https://www.reddit.com/r/selfhosted/comments/1xrupy9/how_to_handle_isodisk_images/)
 <!-- NEWS END -->
