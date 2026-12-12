@@ -2,11 +2,13 @@
 
 Automated ecosystem news relevant to Doprax users.
 
-Last update: 2026-12-11 00:46 UTC
+Last update: 2026-12-12 00:54 UTC
 
 ## Latest Signals
 
 <!-- NEWS START -->
+- Sat, 12 Dec 2026 00:49:54 +0000 — [I Benchmarked 5 PDF Translators on arXiv LaTeX Papers & 50MB Docs (DeepL Pro vs PDFMathTranslate vs Bluente vs OmniDoc)](https://dev.to/cbihalsen/i-benchmarked-5-pdf-translators-on-arxiv-latex-papers-50mb-docs-deepl-pro-vs-pdfmathtranslate-vs-158o)
+- Sat, 12 Dec 2026 00:45:58 +0000 — [Langfuse vs Phoenix: Open-Source LLM Observability](https://dev.to/devtoaaron/langfuse-vs-phoenix-open-source-llm-observability-10ji)
 - Fri, 11 Dec 2026 00:45:08 +0000 — [ERPNext v16 Stock Optimization Advisor](https://dev.to/bijaktechnology/erpnext-v16-stock-optimization-advisor-2l5a)
 - Fri, 11 Dec 2026 00:44:52 +0000 — [Two Bases, One `settings` ConfigMap: A Render-First Check](https://dev.to/codepy_1473/two-bases-one-settings-configmap-a-render-first-check-42gc)
 - Fri, 11 Dec 2026 00:43:34 +0000 — [How Sentry Agent Tracing Caught Two Bugs My MCP Agent Was Hiding](https://dev.to/commodus67/how-sentry-agent-tracing-caught-two-bugs-my-mcp-agent-was-hiding-5144)
@@ -105,6 +107,4 @@ Last update: 2026-12-11 00:46 UTC
 - 2026-11-09T14:53:54+00:00 — [Best price/performance hosting setup for a TypeScript/Node.js SaaS? Dev vs Production, VPS vs PaaS](https://www.reddit.com/r/selfhosted/comments/1xrtp6v/best_priceperformance_hosting_setup_for_a/)
 - Mon, 09 Nov 2026 17:50:00 +0000 — [The Profiler We Weren't Allowed to Have: 72 Hours of Zero-Dependency Rust at Speed Demon 2026](https://dev.to/dannyamah/the-profiler-we-werent-allowed-to-have-72-hours-of-zero-dependency-rust-at-speed-demon-2026-5bnk)
 - Mon, 09 Nov 2026 17:47:32 +0000 — [Breaking the Cold Chain: Technical Breakdown of CVE-2025-41450 and Cyber-Physical OT Sabotage](https://dev.to/gabrieledattile/breaking-the-cold-chain-technical-breakdown-of-cve-2025-41450-and-cyber-physical-ot-sabotage-74h)
-- Mon, 09 Nov 2026 17:46:20 +0000 — [dature: type-safe configuration through plain dataclasses](https://dev.to/niccolum/dature-type-safe-configuration-through-plain-dataclasses-24bi)
-- 2026-11-08T20:36:44+00:00 — [AudioSilo - Self hosted audiobooks](https://www.reddit.com/r/selfhosted/comments/1xr8g7s/audiosilo_self_hosted_audiobooks/)
 <!-- NEWS END -->
