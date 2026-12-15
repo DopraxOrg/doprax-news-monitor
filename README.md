@@ -2,11 +2,12 @@
 
 Automated ecosystem news relevant to Doprax users.
 
-Last update: 2026-12-13 23:16 UTC
+Last update: 2026-12-15 04:08 UTC
 
 ## Latest Signals
 
 <!-- NEWS START -->
+- Tue, 15 Dec 2026 04:00:00 +0000 — [NextAuth Session Null in Production: 7 Causes and Fixes](https://dev.to/try_relia/nextauth-session-null-in-production-7-causes-and-fixes-31m4)
 - Sun, 13 Dec 2026 23:09:39 +0000 — [Caching Official FX Rates in Redis and Cloudflare KV: Once-a-Day Data](https://dev.to/exchange_rateapi_ee936ad/caching-official-fx-rates-in-redis-and-cloudflare-kv-once-a-day-data-3beo)
 - Sat, 12 Dec 2026 00:49:54 +0000 — [I Benchmarked 5 PDF Translators on arXiv LaTeX Papers & 50MB Docs (DeepL Pro vs PDFMathTranslate vs Bluente vs OmniDoc)](https://dev.to/cbihalsen/i-benchmarked-5-pdf-translators-on-arxiv-latex-papers-50mb-docs-deepl-pro-vs-pdfmathtranslate-vs-158o)
 - Sat, 12 Dec 2026 00:45:58 +0000 — [Langfuse vs Phoenix: Open-Source LLM Observability](https://dev.to/devtoaaron/langfuse-vs-phoenix-open-source-llm-observability-10ji)
@@ -106,5 +107,4 @@ Last update: 2026-12-13 23:16 UTC
 - 2026-11-10T09:24:16+00:00 — [n8n queueing every afternoon since I added AI steps. More cores, faster cores, or queue mode?](https://www.reddit.com/r/selfhosted/comments/1xsihpc/n8n_queueing_every_afternoon_since_i_added_ai/)
 - 2026-11-09T19:51:00+00:00 — [Best Backup Strategy for My Home Server?](https://www.reddit.com/r/selfhosted/comments/1xs1ry3/best_backup_strategy_for_my_home_server/)
 - 2026-11-09T14:53:54+00:00 — [Best price/performance hosting setup for a TypeScript/Node.js SaaS? Dev vs Production, VPS vs PaaS](https://www.reddit.com/r/selfhosted/comments/1xrtp6v/best_priceperformance_hosting_setup_for_a/)
-- Mon, 09 Nov 2026 17:50:00 +0000 — [The Profiler We Weren't Allowed to Have: 72 Hours of Zero-Dependency Rust at Speed Demon 2026](https://dev.to/dannyamah/the-profiler-we-werent-allowed-to-have-72-hours-of-zero-dependency-rust-at-speed-demon-2026-5bnk)
 <!-- NEWS END -->
