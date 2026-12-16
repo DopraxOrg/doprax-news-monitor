@@ -2,11 +2,14 @@
 
 Automated ecosystem news relevant to Doprax users.
 
-Last update: 2026-12-16 03:16 UTC
+Last update: 2026-12-16 18:28 UTC
 
 ## Latest Signals
 
 <!-- NEWS START -->
+- Wed, 16 Dec 2026 18:24:28 +0000 — [Project-Level .agent/ Isolation, Dual-Protocol Hooks & Read-Only DB/Redis Plugins](https://dev.to/hippo0913/project-level-agent-isolation-dual-protocol-hooks-read-only-dbredis-plugins-4hkp)
+- Wed, 16 Dec 2026 18:22:42 +0000 — [I Built a Tool That Explains Any GitHub Repo Without Running Its Code.](https://dev.to/zarb450/i-built-a-tool-that-explains-any-github-repo-without-running-its-code-16p)
+- Wed, 16 Dec 2026 18:22:33 +0000 — [Scanning a Live REST API for Vulnerabilities with OWASP ZAP in GitHub Actions (Deployed on Railway)](https://dev.to/angel_gadielhernandezcr/scanning-a-live-rest-api-for-vulnerabilities-with-owasp-zap-in-github-actions-deployed-on-railway-1g1a)
 - Wed, 16 Dec 2026 03:00:00 +0000 — [The Job Listing Was Fake. The Interviewer Was AI. The Scam Was Real](https://dev.to/faraz_farhan_83ed23a154a2/the-job-listing-was-fake-the-interviewer-was-ai-the-scam-was-real-80e)
 - Wed, 16 Dec 2026 02:33:00 +0000 — [Get the Client IP in Next.js, Express, FastAPI, Go and Laravel: A Cheat Sheet](https://dev.to/iplogs/get-the-client-ip-in-nextjs-express-fastapi-go-and-laravel-a-cheat-sheet-chj)
 - Tue, 15 Dec 2026 04:00:00 +0000 — [NextAuth Session Null in Production: 7 Causes and Fixes](https://dev.to/try_relia/nextauth-session-null-in-production-7-causes-and-fixes-31m4)
@@ -104,7 +107,4 @@ Last update: 2026-12-16 03:16 UTC
 - Tue, 10 Nov 2026 15:30:00 +0000 — [Kubernetes - Setup External DNS](https://dev.to/kiriapurv/kubernetes-setup-external-dns-46df)
 - 2026-11-09T23:56:49+00:00 — [Migrating from Proton & Google, what should I self-host next?](https://www.reddit.com/r/selfhosted/comments/1xs7z7z/migrating_from_proton_google_what_should_i/)
 - 2026-11-09T11:03:03+00:00 — [Dawarich 1.22.0 — Alternative to Google Timeline, OwnTracks and Life360](https://www.reddit.com/r/selfhosted/comments/1xrourj/dawarich_1220_alternative_to_google_timeline/)
-- 2026-11-10T12:25:59+00:00 — [Flare: self-hosted OpenTelemetry logs/traces/metrics in one docker compose (MIT)](https://www.reddit.com/r/selfhosted/comments/1xslldi/flare_selfhosted_opentelemetry_logstracesmetrics/)
-- 2026-11-09T19:55:37+00:00 — [IMPS: Self-hosted photo inventory for storage boxes, with printable QR labels](https://www.reddit.com/r/selfhosted/comments/1xs1w9j/imps_selfhosted_photo_inventory_for_storage_boxes/)
-- 2026-11-10T09:24:16+00:00 — [n8n queueing every afternoon since I added AI steps. More cores, faster cores, or queue mode?](https://www.reddit.com/r/selfhosted/comments/1xsihpc/n8n_queueing_every_afternoon_since_i_added_ai/)
 <!-- NEWS END -->
