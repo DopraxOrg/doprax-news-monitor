@@ -2,11 +2,13 @@
 
 Automated ecosystem news relevant to Doprax users.
 
-Last update: 2026-12-16 18:28 UTC
+Last update: 2026-12-17 14:41 UTC
 
 ## Latest Signals
 
 <!-- NEWS START -->
+- Thu, 17 Dec 2026 14:41:49 +0000 — [Agentic Workflows in Java: Spring AI Agent vs LangChain4j Agentic](https://dev.to/nicolasduminil/agentic-workflows-in-java-spring-ai-agent-vs-langchain4j-agentic-3eg8)
+- Thu, 17 Dec 2026 14:38:24 +0000 — [Preventing Multi-Session Chrome Collisions: Tab Ownership Isolation, Desktop Input Mutex, and the 6th Status Color](https://dev.to/hippo0913/preventing-multi-session-chrome-collisions-tab-ownership-isolation-desktop-input-mutex-and-the-1nn1)
 - Wed, 16 Dec 2026 18:24:28 +0000 — [Project-Level .agent/ Isolation, Dual-Protocol Hooks & Read-Only DB/Redis Plugins](https://dev.to/hippo0913/project-level-agent-isolation-dual-protocol-hooks-read-only-dbredis-plugins-4hkp)
 - Wed, 16 Dec 2026 18:22:42 +0000 — [I Built a Tool That Explains Any GitHub Repo Without Running Its Code.](https://dev.to/zarb450/i-built-a-tool-that-explains-any-github-repo-without-running-its-code-16p)
 - Wed, 16 Dec 2026 18:22:33 +0000 — [Scanning a Live REST API for Vulnerabilities with OWASP ZAP in GitHub Actions (Deployed on Railway)](https://dev.to/angel_gadielhernandezcr/scanning-a-live-rest-api-for-vulnerabilities-with-owasp-zap-in-github-actions-deployed-on-railway-1g1a)
@@ -105,6 +107,4 @@ Last update: 2026-12-16 18:28 UTC
 - 2026-11-10T22:36:33+00:00 — [Can I plug and play a drive with files on it in a new system with zimaos](https://www.reddit.com/r/selfhosted/comments/1xt0wyb/can_i_plug_and_play_a_drive_with_files_on_it_in_a/)
 - 2026-11-11T13:15:43+00:00 — [some vpn for my selfhosted minecraft server because my router broke](https://www.reddit.com/r/selfhosted/comments/1xthgnz/some_vpn_for_my_selfhosted_minecraft_server/)
 - Tue, 10 Nov 2026 15:30:00 +0000 — [Kubernetes - Setup External DNS](https://dev.to/kiriapurv/kubernetes-setup-external-dns-46df)
-- 2026-11-09T23:56:49+00:00 — [Migrating from Proton & Google, what should I self-host next?](https://www.reddit.com/r/selfhosted/comments/1xs7z7z/migrating_from_proton_google_what_should_i/)
-- 2026-11-09T11:03:03+00:00 — [Dawarich 1.22.0 — Alternative to Google Timeline, OwnTracks and Life360](https://www.reddit.com/r/selfhosted/comments/1xrourj/dawarich_1220_alternative_to_google_timeline/)
 <!-- NEWS END -->
