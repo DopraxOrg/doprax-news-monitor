@@ -2,11 +2,12 @@
 
 Automated ecosystem news relevant to Doprax users.
 
-Last update: 2026-12-21 17:19 UTC
+Last update: 2026-12-22 15:21 UTC
 
 ## Latest Signals
 
 <!-- NEWS START -->
+- Tue, 22 Dec 2026 15:15:06 +0000 — [LeaderboardCoup Explained: How 10,000+ Malicious AI Agent Skills Hijacked skills.sh](https://dev.to/muhammad_rauf_94e46dca55a/leaderboardcoup-explained-how-10000-malicious-ai-agent-skills-hijacked-skillssh-7km)
 - Sat, 19 Dec 2026 13:34:24 +0000 — [How a Cached amd64 Docker Image Made PostgreSQL 18 Look 46% Slower](https://dev.to/taras_h_7a24f2b356a6e/how-a-cached-amd64-docker-image-made-postgresql-18-look-46-slower-47j7)
 - Fri, 18 Dec 2026 14:16:53 +0000 — [Pod Topology Spread Constraints: Really Spreading Your Replicas Across Zones and Nodes](https://dev.to/florient/pod-topology-spread-constraints-really-spreading-your-replicas-across-zones-and-nodes-2anf)
 - Fri, 18 Dec 2026 14:16:05 +0000 — [How to Add a 24/7 Gemini AI Product Assistant to a Static Web Catalog ($0/Month)](https://dev.to/rategoan/how-to-add-a-247-gemini-ai-product-assistant-to-a-static-web-catalog-0month-571g)
@@ -106,5 +107,4 @@ Last update: 2026-12-21 17:19 UTC
 - 2026-11-11T11:34:41+00:00 — [Rewindarr: a self-hosted Spotify Wrapped style recap for Plex and Jellyfin](https://www.reddit.com/r/selfhosted/comments/1xtfi4f/rewindarr_a_selfhosted_spotify_wrapped_style/)
 - 2026-11-10T05:45:12+00:00 — [Anchor Notes: a self-hosted Google Keep alternative, now with a full redesign, highlights and a slash menu](https://www.reddit.com/r/selfhosted/comments/1xsf0kh/anchor_notes_a_selfhosted_google_keep_alternative/)
 - 2026-11-10T15:53:52+00:00 — [Container Onion Service: a rootless container that proxies a website as a hidden service on the Tor network (AGPLv3)](https://www.reddit.com/r/selfhosted/comments/1xsqg8g/container_onion_service_a_rootless_container_that/)
-- 2026-11-11T11:51:32+00:00 — [Senlo v0.1.0: the lifecycle editor I promised last time, plus any SMTP server and encrypted credentials](https://www.reddit.com/r/selfhosted/comments/1xtfsos/senlo_v010_the_lifecycle_editor_i_promised_last/)
 <!-- NEWS END -->
