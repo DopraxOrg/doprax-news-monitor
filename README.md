@@ -2,11 +2,13 @@
 
 Automated ecosystem news relevant to Doprax users.
 
-Last update: 2026-12-24 15:10 UTC
+Last update: 2026-12-25 15:17 UTC
 
 ## Latest Signals
 
 <!-- NEWS START -->
+- Fri, 25 Dec 2026 15:09:37 +0000 — [Multi-Model Coding Agent Routing: DeepSeek V4.1 Flash, Kimi K3.1 Pro, and GLM-5.4 Benchmarked on httpx](https://dev.to/buluo/multi-model-coding-agent-routing-deepseek-v41-flash-kimi-k31-pro-and-glm-54-benchmarked-on-2g1l)
+- Fri, 25 Dec 2026 15:09:01 +0000 — [Best enterprise AI search tools in 2026: 7 options compared for retrieval, ACLs, and graph context](https://dev.to/kapilanspec/best-enterprise-ai-search-tools-in-2026-7-options-compared-for-retrieval-acls-and-graph-context-97b)
 - Thu, 24 Dec 2026 15:07:17 +0000 — [How to turn a Linux mini-PC into a private home cloud](https://dev.to/ahmed_tabib_ts/how-to-turn-a-linux-mini-pc-into-a-private-home-cloud-5h9c)
 - Thu, 24 Dec 2026 15:05:33 +0000 — [UNIX Networking and Socket Diagnostics: ss, dig, nc, and curl](https://dev.to/mmontuori/unix-networking-and-socket-diagnostics-ss-dig-nc-and-curl-acj)
 - Wed, 23 Dec 2026 15:10:25 +0000 — [Fine-Tuning Owns Identity. Prompting Owns Instruction. RAG Owns Knowledge.](https://dev.to/aws-builders/fine-tuning-owns-identity-prompting-owns-instruction-rag-owns-knowledge-3adl)
@@ -105,6 +107,4 @@ Last update: 2026-12-24 15:10 UTC
 - 2026-11-12T09:35:01+00:00 — [disclaimrNG – an open-source email signature server that works with Stalwart (milter + AD/LDAP)](https://www.reddit.com/r/selfhosted/comments/1xu8htq/disclaimrng_an_opensource_email_signature_server/)
 - 2026-11-12T13:07:08+00:00 — [Job Tracker — automate job capture and keep reposts and application history together](https://www.reddit.com/r/selfhosted/comments/1xucau2/job_tracker_automate_job_capture_and_keep_reposts/)
 - Wed, 11 Nov 2026 15:30:14 +0000 — [Kubernetes metrics cardinality: cut what nobody reads](https://dev.to/spanobserver/kubernetes-metrics-cardinality-cut-what-nobody-reads-5720)
-- 2026-11-11T07:50:49+00:00 — [DockTail 1.8: Tailscale Services for your Docker containers, now with custom paths, multiple services per container and no host ports needed](https://www.reddit.com/r/selfhosted/comments/1xtbx7a/docktail_18_tailscale_services_for_your_docker/)
-- 2026-11-11T15:32:31+00:00 — [Need OS recommendations](https://www.reddit.com/r/selfhosted/comments/1xtkr5f/need_os_recommendations/)
 <!-- NEWS END -->
