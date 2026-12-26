@@ -2,11 +2,12 @@
 
 Automated ecosystem news relevant to Doprax users.
 
-Last update: 2026-12-25 15:17 UTC
+Last update: 2026-12-26 14:30 UTC
 
 ## Latest Signals
 
 <!-- NEWS START -->
+- Sat, 26 Dec 2026 14:17:32 +0000 — [Re-skinning a Family Connection App into an Analog Shortwave Radio Studio (in Minutes)](https://dev.to/athlawange/re-skinning-a-family-connection-app-into-an-analog-shortwave-radio-studio-in-minutes-2gbg)
 - Fri, 25 Dec 2026 15:09:37 +0000 — [Multi-Model Coding Agent Routing: DeepSeek V4.1 Flash, Kimi K3.1 Pro, and GLM-5.4 Benchmarked on httpx](https://dev.to/buluo/multi-model-coding-agent-routing-deepseek-v41-flash-kimi-k31-pro-and-glm-54-benchmarked-on-2g1l)
 - Fri, 25 Dec 2026 15:09:01 +0000 — [Best enterprise AI search tools in 2026: 7 options compared for retrieval, ACLs, and graph context](https://dev.to/kapilanspec/best-enterprise-ai-search-tools-in-2026-7-options-compared-for-retrieval-acls-and-graph-context-97b)
 - Thu, 24 Dec 2026 15:07:17 +0000 — [How to turn a Linux mini-PC into a private home cloud](https://dev.to/ahmed_tabib_ts/how-to-turn-a-linux-mini-pc-into-a-private-home-cloud-5h9c)
@@ -106,5 +107,4 @@ Last update: 2026-12-25 15:17 UTC
 - 2026-11-11T06:18:43+00:00 — [What a self-hosted dashboard looks like on 31.5 inches of colour e-ink](https://www.reddit.com/r/selfhosted/comments/1xtaf06/what_a_selfhosted_dashboard_looks_like_on_315/)
 - 2026-11-12T09:35:01+00:00 — [disclaimrNG – an open-source email signature server that works with Stalwart (milter + AD/LDAP)](https://www.reddit.com/r/selfhosted/comments/1xu8htq/disclaimrng_an_opensource_email_signature_server/)
 - 2026-11-12T13:07:08+00:00 — [Job Tracker — automate job capture and keep reposts and application history together](https://www.reddit.com/r/selfhosted/comments/1xucau2/job_tracker_automate_job_capture_and_keep_reposts/)
-- Wed, 11 Nov 2026 15:30:14 +0000 — [Kubernetes metrics cardinality: cut what nobody reads](https://dev.to/spanobserver/kubernetes-metrics-cardinality-cut-what-nobody-reads-5720)
 <!-- NEWS END -->
