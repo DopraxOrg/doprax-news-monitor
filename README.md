@@ -2,11 +2,14 @@
 
 Automated ecosystem news relevant to Doprax users.
 
-Last update: 2026-12-26 14:30 UTC
+Last update: 2026-12-27 14:54 UTC
 
 ## Latest Signals
 
 <!-- NEWS START -->
+- Sun, 27 Dec 2026 14:36:37 +0000 — [Building Cross-Platform Agents From YAML: A Four-Agent Microsoft Agent Framework Loop on Azure Container Apps](https://dev.to/xbill/building-cross-platform-agents-from-yaml-a-four-agent-microsoft-agent-framework-loop-on-azure-5f18)
+- Sun, 27 Dec 2026 14:30:00 +0000 — [Pod Pending, 0/2 nodes are available: how to read it](https://dev.to/deepboda/pod-pending-02-nodes-are-available-how-to-read-it-1cg)
+- Sun, 27 Dec 2026 14:17:56 +0000 — [CodeRabbit vs SonarQube vs Lenscheck: three different answers to \"is this PR safe?\"](https://dev.to/ankushsinghgandhi/coderabbit-vs-sonarqube-vs-lenscheck-three-different-answers-to-is-this-pr-safe-3079)
 - Sat, 26 Dec 2026 14:17:32 +0000 — [Re-skinning a Family Connection App into an Analog Shortwave Radio Studio (in Minutes)](https://dev.to/athlawange/re-skinning-a-family-connection-app-into-an-analog-shortwave-radio-studio-in-minutes-2gbg)
 - Fri, 25 Dec 2026 15:09:37 +0000 — [Multi-Model Coding Agent Routing: DeepSeek V4.1 Flash, Kimi K3.1 Pro, and GLM-5.4 Benchmarked on httpx](https://dev.to/buluo/multi-model-coding-agent-routing-deepseek-v41-flash-kimi-k31-pro-and-glm-54-benchmarked-on-2g1l)
 - Fri, 25 Dec 2026 15:09:01 +0000 — [Best enterprise AI search tools in 2026: 7 options compared for retrieval, ACLs, and graph context](https://dev.to/kapilanspec/best-enterprise-ai-search-tools-in-2026-7-options-compared-for-retrieval-acls-and-graph-context-97b)
@@ -104,7 +107,4 @@ Last update: 2026-12-26 14:30 UTC
 - 2026-11-11T20:30:05+00:00 — [Pi-Dock-Wifi: a Raspberry Pi 5 router with two Wi-Fi cards, Pi-hole and web dashboard](https://www.reddit.com/r/selfhosted/comments/1xtsr4b/pidockwifi_a_raspberry_pi_5_router_with_two_wifi/)
 - 2026-11-12T19:06:14+00:00 — [Looking for self hosted Cookshelf alternative](https://www.reddit.com/r/selfhosted/comments/1xulknn/looking_for_self_hosted_cookshelf_alternative/)
 - 2026-11-05T23:01:24+00:00 — [New Project Megathread - Week of 05 Nov 2026](https://www.reddit.com/r/selfhosted/comments/1xox23i/new_project_megathread_week_of_05_nov_2026/)
-- 2026-11-11T06:18:43+00:00 — [What a self-hosted dashboard looks like on 31.5 inches of colour e-ink](https://www.reddit.com/r/selfhosted/comments/1xtaf06/what_a_selfhosted_dashboard_looks_like_on_315/)
-- 2026-11-12T09:35:01+00:00 — [disclaimrNG – an open-source email signature server that works with Stalwart (milter + AD/LDAP)](https://www.reddit.com/r/selfhosted/comments/1xu8htq/disclaimrng_an_opensource_email_signature_server/)
-- 2026-11-12T13:07:08+00:00 — [Job Tracker — automate job capture and keep reposts and application history together](https://www.reddit.com/r/selfhosted/comments/1xucau2/job_tracker_automate_job_capture_and_keep_reposts/)
 <!-- NEWS END -->
