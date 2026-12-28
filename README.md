@@ -2,11 +2,13 @@
 
 Automated ecosystem news relevant to Doprax users.
 
-Last update: 2026-12-27 14:54 UTC
+Last update: 2026-12-28 18:15 UTC
 
 ## Latest Signals
 
 <!-- NEWS START -->
+- Mon, 28 Dec 2026 12:43:26 +0000 — [FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/)
+- Mon, 28 Dec 2026 18:11:21 +0000 — [Why Client-Side Click-Fraud Pixels Fail on Google Ads PMax iOS ?wbraid= — and How We Built a Pre-Pixel Self-Hosted Edge Gate](https://dev.to/newsfro_af4238fd2bba/why-client-side-click-fraud-pixels-fail-on-google-ads-pmax-ios-wbraid-and-how-we-built-a-2b5i)
 - Sun, 27 Dec 2026 14:36:37 +0000 — [Building Cross-Platform Agents From YAML: A Four-Agent Microsoft Agent Framework Loop on Azure Container Apps](https://dev.to/xbill/building-cross-platform-agents-from-yaml-a-four-agent-microsoft-agent-framework-loop-on-azure-5f18)
 - Sun, 27 Dec 2026 14:30:00 +0000 — [Pod Pending, 0/2 nodes are available: how to read it](https://dev.to/deepboda/pod-pending-02-nodes-are-available-how-to-read-it-1cg)
 - Sun, 27 Dec 2026 14:17:56 +0000 — [CodeRabbit vs SonarQube vs Lenscheck: three different answers to \"is this PR safe?\"](https://dev.to/ankushsinghgandhi/coderabbit-vs-sonarqube-vs-lenscheck-three-different-answers-to-is-this-pr-safe-3079)
@@ -105,6 +107,4 @@ Last update: 2026-12-27 14:54 UTC
 - 2026-11-13T06:09:19+00:00 — [Help me check my security risk with a port forwarded instance of slskd](https://www.reddit.com/r/selfhosted/comments/1xv08m7/help_me_check_my_security_risk_with_a_port/)
 - 2026-11-13T14:31:42+00:00 — [Claude Code deletes its session transcripts after 30 days by default. I keep mine on my own box and run a dashboard over them](https://www.reddit.com/r/selfhosted/comments/1xv9ece/claude_code_deletes_its_session_transcripts_after/)
 - 2026-11-11T20:30:05+00:00 — [Pi-Dock-Wifi: a Raspberry Pi 5 router with two Wi-Fi cards, Pi-hole and web dashboard](https://www.reddit.com/r/selfhosted/comments/1xtsr4b/pidockwifi_a_raspberry_pi_5_router_with_two_wifi/)
-- 2026-11-12T19:06:14+00:00 — [Looking for self hosted Cookshelf alternative](https://www.reddit.com/r/selfhosted/comments/1xulknn/looking_for_self_hosted_cookshelf_alternative/)
-- 2026-11-05T23:01:24+00:00 — [New Project Megathread - Week of 05 Nov 2026](https://www.reddit.com/r/selfhosted/comments/1xox23i/new_project_megathread_week_of_05_nov_2026/)
 <!-- NEWS END -->
