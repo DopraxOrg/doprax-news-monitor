@@ -2,11 +2,12 @@
 
 Automated ecosystem news relevant to Doprax users.
 
-Last update: 2026-12-28 18:15 UTC
+Last update: 2026-12-29 16:01 UTC
 
 ## Latest Signals
 
 <!-- NEWS START -->
+- Tue, 29 Dec 2026 16:00:00 +0000 — [The Test Harness Is Part of the Product](https://dev.to/debashish_ghosal/the-test-harness-is-part-of-the-product-3h9i)
 - Mon, 28 Dec 2026 12:43:26 +0000 — [FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/)
 - Mon, 28 Dec 2026 18:11:21 +0000 — [Why Client-Side Click-Fraud Pixels Fail on Google Ads PMax iOS ?wbraid= — and How We Built a Pre-Pixel Self-Hosted Edge Gate](https://dev.to/newsfro_af4238fd2bba/why-client-side-click-fraud-pixels-fail-on-google-ads-pmax-ios-wbraid-and-how-we-built-a-2b5i)
 - Sun, 27 Dec 2026 14:36:37 +0000 — [Building Cross-Platform Agents From YAML: A Four-Agent Microsoft Agent Framework Loop on Azure Container Apps](https://dev.to/xbill/building-cross-platform-agents-from-yaml-a-four-agent-microsoft-agent-framework-loop-on-azure-5f18)
@@ -106,5 +107,4 @@ Last update: 2026-12-28 18:15 UTC
 - 2026-11-12T18:25:35+00:00 — [UptimeKuma | Too many False-Positive Notifications](https://www.reddit.com/r/selfhosted/comments/1xukh5f/uptimekuma_too_many_falsepositive_notifications/)
 - 2026-11-13T06:09:19+00:00 — [Help me check my security risk with a port forwarded instance of slskd](https://www.reddit.com/r/selfhosted/comments/1xv08m7/help_me_check_my_security_risk_with_a_port/)
 - 2026-11-13T14:31:42+00:00 — [Claude Code deletes its session transcripts after 30 days by default. I keep mine on my own box and run a dashboard over them](https://www.reddit.com/r/selfhosted/comments/1xv9ece/claude_code_deletes_its_session_transcripts_after/)
-- 2026-11-11T20:30:05+00:00 — [Pi-Dock-Wifi: a Raspberry Pi 5 router with two Wi-Fi cards, Pi-hole and web dashboard](https://www.reddit.com/r/selfhosted/comments/1xtsr4b/pidockwifi_a_raspberry_pi_5_router_with_two_wifi/)
 <!-- NEWS END -->
