@@ -2,11 +2,12 @@
 
 Automated ecosystem news relevant to Doprax users.
 
-Last update: 2026-12-31 15:50 UTC
+Last update: 2027-01-01 16:09 UTC
 
 ## Latest Signals
 
 <!-- NEWS START -->
+- Fri, 01 Jan 2027 16:07:54 +0000 — [Case study: the SVG malware scam aimed at freelance devs](https://dev.to/thangl3/case-study-the-svg-malware-scam-aimed-at-freelance-devs-592n)
 - Thu, 31 Dec 2026 15:43:28 +0000 — [How Software Developers Can Transition into DevOps: A Practical Learning Roadmap](https://dev.to/sneha0420/how-software-developers-can-transition-into-devops-a-practical-learning-roadmap-1chh)
 - Tue, 29 Dec 2026 16:00:00 +0000 — [The Test Harness Is Part of the Product](https://dev.to/debashish_ghosal/the-test-harness-is-part-of-the-product-3h9i)
 - Mon, 28 Dec 2026 12:43:26 +0000 — [FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/)
@@ -106,5 +107,4 @@ Last update: 2026-12-31 15:50 UTC
 - 2026-11-13T07:52:48+00:00 — [Has anyone tried TeslaSync? A promising self-hosted TeslaMate alternative](https://www.reddit.com/r/selfhosted/comments/1xv1xn8/has_anyone_tried_teslasync_a_promising_selfhosted/)
 - 2026-11-12T19:46:06+00:00 — [The Low-Complexity Stack: Self-Hosting with OpenSUSE MicroOS and Podman](https://www.reddit.com/r/selfhosted/comments/1xumnpe/the_lowcomplexity_stack_selfhosting_with_opensuse/)
 - 2026-11-12T18:25:35+00:00 — [UptimeKuma | Too many False-Positive Notifications](https://www.reddit.com/r/selfhosted/comments/1xukh5f/uptimekuma_too_many_falsepositive_notifications/)
-- 2026-11-13T06:09:19+00:00 — [Help me check my security risk with a port forwarded instance of slskd](https://www.reddit.com/r/selfhosted/comments/1xv08m7/help_me_check_my_security_risk_with_a_port/)
 <!-- NEWS END -->
