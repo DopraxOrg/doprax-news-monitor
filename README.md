@@ -2,11 +2,15 @@
 
 Automated ecosystem news relevant to Doprax users.
 
-Last update: 2027-01-01 16:09 UTC
+Last update: 2027-01-02 14:53 UTC
 
 ## Latest Signals
 
 <!-- NEWS START -->
+- Sat, 02 Jan 2027 14:43:44 +0000 — [My new colleague doesn't sleep, doesn't eat, and sometimes breaks prod: AI agents in DevOps](https://dev.to/oleksandr_devops/my-new-colleague-doesnt-sleep-doesnt-eat-and-sometimes-breaks-prod-ai-agents-in-devops-33ik)
+- Sat, 02 Jan 2027 14:42:26 +0000 — [Can One Server Run Your AI Agent's Sandboxes? I Tried E2B Embed on an Azure VM](https://dev.to/archclaw/can-one-server-run-your-ai-agents-sandboxes-i-tried-e2b-embed-on-an-azure-vm-52od)
+- Sat, 02 Jan 2027 14:39:45 +0000 — [Twelve Starters, One Command: How I Start Every 2027 Project](https://dev.to/ke_jia_24bb2f9f84f14f728a/twelve-starters-one-command-how-i-start-every-2027-project-ljj)
+- Sat, 02 Jan 2027 14:39:41 +0000 — [The 2027 Repo New Year's Cleanup: 3 Commands, 10 Minutes, Zero Excuses](https://dev.to/ke_jia_24bb2f9f84f14f728a/the-2027-repo-new-years-cleanup-3-commands-10-minutes-zero-excuses-187c)
 - Fri, 01 Jan 2027 16:07:54 +0000 — [Case study: the SVG malware scam aimed at freelance devs](https://dev.to/thangl3/case-study-the-svg-malware-scam-aimed-at-freelance-devs-592n)
 - Thu, 31 Dec 2026 15:43:28 +0000 — [How Software Developers Can Transition into DevOps: A Practical Learning Roadmap](https://dev.to/sneha0420/how-software-developers-can-transition-into-devops-a-practical-learning-roadmap-1chh)
 - Tue, 29 Dec 2026 16:00:00 +0000 — [The Test Harness Is Part of the Product](https://dev.to/debashish_ghosal/the-test-harness-is-part-of-the-product-3h9i)
@@ -103,8 +107,4 @@ Last update: 2027-01-01 16:09 UTC
 - 2026-11-13T15:57:03+00:00 — [trying to know when something at home goes down before anyone notices, self hosted options](https://www.reddit.com/r/selfhosted/comments/1xvbj9n/trying_to_know_when_something_at_home_goes_down/)
 - Fri, 13 Nov 2026 15:39:48 +0000 — [Whose permissions does your MCP search run with?](https://dev.to/dudko-dev/whose-permissions-does-your-mcp-search-run-with-1fc)
 - Fri, 13 Nov 2026 15:38:21 +0000 — [Monolith, Modular Monolith, and Microservices: A Practical Comparison for .NET](https://dev.to/mgebrov/monolith-modular-monolith-and-microservices-a-practical-comparison-for-net-pdc)
-- 2026-11-12T12:14:49+00:00 — [M720q Tiny as a DIY NAS + homelab: most reliable SATA expansion for 4 drives?](https://www.reddit.com/r/selfhosted/comments/1xub8mf/m720q_tiny_as_a_diy_nas_homelab_most_reliable/)
-- 2026-11-13T07:52:48+00:00 — [Has anyone tried TeslaSync? A promising self-hosted TeslaMate alternative](https://www.reddit.com/r/selfhosted/comments/1xv1xn8/has_anyone_tried_teslasync_a_promising_selfhosted/)
-- 2026-11-12T19:46:06+00:00 — [The Low-Complexity Stack: Self-Hosting with OpenSUSE MicroOS and Podman](https://www.reddit.com/r/selfhosted/comments/1xumnpe/the_lowcomplexity_stack_selfhosting_with_opensuse/)
-- 2026-11-12T18:25:35+00:00 — [UptimeKuma | Too many False-Positive Notifications](https://www.reddit.com/r/selfhosted/comments/1xukh5f/uptimekuma_too_many_falsepositive_notifications/)
 <!-- NEWS END -->
